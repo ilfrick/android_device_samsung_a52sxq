@@ -1,0 +1,7 @@
+[
+    {
+        "repository": "ilfrick/android_device_samsung_sm7325-common",
+        "target_path": "device/samsung/sm7325-common",
+        "branch": "lineage-23.0"
+    }
+]
